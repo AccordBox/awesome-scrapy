@@ -80,6 +80,8 @@
 
 * [scrapy-crawlera](https://github.com/scrapy-plugins/scrapy-crawlera) Crawlera routes requests through a pool of IPs, throttling access by introducing delays and discarding IPs from the pool when they get banned from certain domains, or have other problems.
 
+* [scrapy-proxy-monster](https://github.com/proxy-monster/scraping-examples/tree/main/scrapy-proxy-monster) Downloader middleware for proxy.monster gateways: rotating or sticky sessions, per-request country targeting, and a retry with a new IP on 403/429.
+
 ### Data Processing
 
 * [scrapy-elasticsearch](https://github.com/knockrentals/scrapy-elasticsearch) A scrapy pipeline which send items to Elastic Search server
